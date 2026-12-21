@@ -1,0 +1,50 @@
+/* ==========================================================================
+   TIMBER WORLD — DESIGN TOKENS            ✏️  SAFE TO EDIT
+   --------------------------------------------------------------------------
+   Change brand colours, fonts, spacing and radius here. Every page and
+   component reads from these variables, so one edit updates the whole site.
+   ========================================================================== */
+
+:root {
+  /* ---- Brand colours (taken from the TWL Master Presentation) ---- */
+  --c-burgundy:       #6a1b22;   /* primary brand red */
+  --c-burgundy-deep:  #4a1217;   /* hover / deep sections */
+  --c-ink:            #141110;   /* near-black backgrounds */
+  --c-charcoal:       #1f1a18;   /* dark section background */
+  --c-charcoal-2:     #2a2321;   /* cards on dark */
+  --c-cream:          #f4eee6;   /* light section background */
+  --c-sand:           #e7ddd0;   /* borders on light, subtle fills */
+  --c-gold:           #c9a46e;   /* italic accent words, rules, labels */
+  --c-gold-soft:      #dcc29a;
+  --c-white:          #ffffff;
+
+  /* ---- Text colours ---- */
+  --t-on-dark:        #f4eee6;
+  --t-on-dark-muted:  rgba(244, 238, 230, 0.68);
+  --t-on-light:       #1f1a18;
+  --t-on-light-muted: #6b625c;
+
+  /* ---- Typography ---- */
+  --f-display: "Cormorant Garamond", "Times New Roman", serif;  /* headings */
+  --f-body:    "Jost", "Helvetica Neue", Arial, sans-serif;     /* body + labels */
+
+  --fs-hero:   clamp(2.9rem, 6.4vw, 6.2rem);
+  --fs-h1:     clamp(2.4rem, 4.6vw, 4.4rem);
+  --fs-h2:     clamp(2rem, 3.6vw, 3.4rem);
+  --fs-h3:     clamp(1.35rem, 1.8vw, 1.7rem);
+  --fs-body:   1.02rem;
+  --fs-small:  0.88rem;
+  --fs-label:  0.72rem;
+  --ls-label:  0.32em;           /* the wide letter-spacing used on deck labels */
+
+  /* ---- Layout ---- */
+  --container: 1320px;
+  --gutter:    clamp(1.25rem, 4vw, 3rem);
+  --section-y: clamp(4.5rem, 10vw, 9rem);
+  --radius:    2px;              /* keep sharp: premium joinery look */
+  --header-h:  84px;
+
+  /* ---- Motion ---- */
+  --ease:      cubic-bezier(.2, .7, .1, 1);
+  --dur:       .7s;
+}
