@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Timber World Limited</title>
+  <meta name="description" content="Start a project with Timber World. Visit our workshop on Gilgil Road, Industrial Area, Nairobi, or send us your brief.">
+  <meta property="og:title" content="Contact — Timber World Limited">
+  <meta property="og:description" content="Start a project with Timber World. Visit our workshop on Gilgil Road, Industrial Area, Nairobi, or send us your brief.">
+  <meta property="og:image" content="assets/images/brand/og-image.jpg">
+  <meta name="theme-color" content="#141110">
+  <link rel="icon" href="assets/images/brand/favicon.png">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Styles: tokens first (edit), then core -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-render="header"></div>
+
+  <main id="main">
+
+    <!-- ===================== PAGE HERO ===================== -->
+    <section class="page-hero" style="min-height:58svh">
+      <img src="assets/images/process/design-office.jpg" alt="Timber World design office with material swatches">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+        <span class="eyebrow">Start a Project</span>
+        <h1>Tell us what you <em>want to build.</em></h1>
+        <p class="lead">Share a brief, drawings or a single reference image. We'll arrange a site recce and come back with a 3D concept and a line-by-line quotation.</p>
+      </div>
+    </section>
+
+    <!-- ===================== FORM + DETAILS ===================== -->
+    <section class="section textured-dark on-dark">
+      <div class="container">
+        <div class="split" style="align-items:start">
+          <div class="reveal">
+            <span class="eyebrow"><span class="num">01</span>Project Enquiry</span>
+            <h2>Start the <em>conversation.</em></h2>
+            <!-- Form sends to WhatsApp by default, or to formEndpoint in site-config.js -->
+            <form class="form mt-l" data-form="enquiry" novalidate>
+              <div class="field"><label for="f-name">Full name *</label><input id="f-name" name="name" required autocomplete="name"></div>
+              <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
+              <div class="field"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+              <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+              <div class="field">
+                <label for="f-type">Project type *</label>
+                <select id="f-type" name="type" required>
+                  <option value="">Select…</option>
+                  <option>Hotel &amp; Resort</option><option>Golf / Sports Club</option><option>Bar, Lounge or Restaurant</option>
+                  <option>Retail &amp; Brand Activation</option><option>Corporate / Office</option><option>Residential</option><option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-interest">Interested in *</label>
+                <select id="f-interest" name="interest" required>
+                  <option value="">Select…</option>
+                  <option>Full Interior Fit-Out</option><option>Bar Counters</option><option>Doors</option><option>Wardrobes</option>
+                  <option>Kitchens &amp; Cabinetry</option><option>Furniture</option><option>Custom FSUs</option><option>Signage</option>
+                  <option>CNC &amp; Laser</option><option>Interior Finishes</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-location">Project location</label><input id="f-location" name="location" placeholder="e.g. Westlands, Nairobi"></div>
+              <div class="field">
+                <label for="f-timeline">Timeline</label>
+                <select id="f-timeline" name="timeline">
+                  <option value="">Select…</option><option>Within 3 months</option><option>3 – 6 months</option><option>6+ months</option><option>Just exploring</option>
+                </select>
+              </div>
+              <div class="field full"><label for="f-message">Your brief *</label><textarea id="f-message" name="message" required placeholder="Space, dimensions, style references, budget range…"></textarea></div>
+              <label class="check full"><input type="checkbox" required> I agree to Timber World contacting me about this enquiry.</label>
+              <div class="full" style="display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center">
+                <button class="btn btn--gold" type="submit">Send Enquiry
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+                <span class="form-status" role="status"></span>
+              </div>
+            </form>
+          </div>
+
+          <div class="reveal reveal-delay-2">
+            <span class="eyebrow"><span class="num">02</span>Visit the Workshop</span>
+            <ul class="contact-list">
+              <li><small>Address</small><a data-contact="address" href="#" target="_blank" rel="noopener"></a></li>
+              <li><small>Phone</small><a data-contact="phone" href="#"></a></li>
+              <li><small>Email</small><a data-contact="email" href="#"></a></li>
+              <li><small>Hours</small><span data-contact="hours"></span></li>
+              <li><small>WhatsApp</small><a data-contact="whatsapp" href="#" target="_blank" rel="noopener">Chat with our team →</a></li>
+            </ul>
+            <iframe class="map mt-l" data-contact="map" title="Timber World location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHAT HAPPENS NEXT ===================== -->
+    <section class="section on-light">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">What Happens Next</span><h2 class="mb-0">From enquiry to <em>approved design.</em></h2></div>
+          <p class="muted">A clear path, with no surprises on cost or timing.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="value-card reveal"><span class="num">01</span><h3>Brief Call</h3><p class="muted">We understand the space, the use and the budget.</p></div>
+          <div class="value-card reveal reveal-delay-1"><span class="num">02</span><h3>Site Recce</h3><p class="muted">Our team measures on site and captures the details.</p></div>
+          <div class="value-card reveal reveal-delay-2"><span class="num">03</span><h3>3D Concept</h3><p class="muted">Photoreal renders so you see it before it's built.</p></div>
+          <div class="value-card reveal reveal-delay-3"><span class="num">04</span><h3>BOQ &amp; Quote</h3><p class="muted">Line-by-line pricing, contract and production slot.</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-render="footer"></div>
+
+  <!-- Scripts: config + data (edit) → core (don't edit) -->
+  <script src="assets/js/config/site-config.js"></script>
+  <script src="assets/js/data/services.js"></script>
+  <script src="assets/js/data/projects.js"></script>
+  <script src="assets/js/data/collections.js"></script>
+  <script src="assets/js/data/portfolio.js"></script>
+  <script src="assets/js/core/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects & Portfolio — Timber World Limited</title>
+  <meta name="description" content="107 projects across eleven sectors — hotels, golf and sports clubs, bars, restaurants, retail, residential and brand assets across Kenya, Uganda and Tanzania.">
+  <meta property="og:title" content="Projects & Portfolio — Timber World Limited">
+  <meta property="og:description" content="107 projects across eleven sectors — hotels, golf and sports clubs, bars, restaurants, retail, residential and brand assets across Kenya, Uganda and Tanzania.">
+  <meta property="og:image" content="assets/images/brand/og-image.jpg">
+  <meta name="theme-color" content="#141110">
+  <link rel="icon" href="assets/images/brand/favicon.png">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Styles: tokens first (edit), then core -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-render="header"></div>
+
+  <main id="main">
+
+    <!-- ===================== PAGE HERO ===================== -->
+    <section class="page-hero">
+      <img src="assets/images/hero/hero-muthaiga-clubhouse.jpg" alt="Muthaiga Golf Club clubhouse bar">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Projects</div>
+        <span class="eyebrow">Project Portfolio</span>
+        <h1>Eleven sectors. <em>One workshop.</em></h1>
+        <p class="lead">From flagship hotels and private clubs to bars, retail floors and homes — every project designed, built and installed by our own team.</p>
+      </div>
+    </section>
+
+    <!-- ===================== FILTERABLE GRID ===================== -->
+    <!-- Cards are generated from assets/js/data/projects.js -->
+    <section class="section textured-dark on-dark">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow"><span class="num">01</span>Case Studies</span><h2 class="mb-0">Selected <em>work.</em></h2></div>
+          <p class="muted">Filter by sector. Tap a project to open the full gallery — use arrow keys or swipe to move through it.</p>
+        </div>
+        <div class="filters" data-render="project-filters"></div>
+        <div class="grid grid-2 projects-grid" data-render="projects"></div>
+      </div>
+    </section>
+
+    <!-- ===================== RAW TO HANDOVER ===================== -->
+    <section class="section on-light">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow"><span class="num">02</span>Chui Bar</span><h2 class="mb-0">Raw shell to <em>handover.</em></h2></div>
+          <p class="muted">A bare shell becomes a finished bar in one coordinated programme — the same crew from first fix to final snag.</p>
+        </div>
+        <div class="grid grid-2" data-gallery="Chui Bar" data-sector="Raw → Handover">
+          <div class="reveal"><div class="media ratio-4x3"><img data-zoom src="assets/images/projects/chui-bar/before.jpg" alt="Before — raw shell on site" loading="lazy"></div><span class="caption" style="color:var(--c-burgundy)">Before</span></div>
+          <div class="reveal reveal-delay-1"><div class="media ratio-4x3"><img data-zoom src="assets/images/projects/chui-bar/handover.jpg" alt="Handover — the finished Chui Bar" loading="lazy"></div><span class="caption" style="color:var(--c-burgundy)">Handover</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FULL LIST ===================== -->
+    <!-- Generated from assets/js/data/portfolio.js -->
+    <section class="section on-ink">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow"><span class="num">03</span>The Master Board</span><h2 class="mb-0"><span data-render="portfolio-total">107</span> projects <em>and counting.</em></h2></div>
+          <p class="muted">Clubs, bars, hotels, restaurants, airports, homes, retail, corporate and brand assets — across Kenya, Uganda and Tanzania.</p>
+        </div>
+        <div class="portfolio-list" data-render="portfolio"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="section textured-burgundy on-burgundy cta-band">
+      <div class="container reveal">
+        <span class="eyebrow">Your Project Next</span>
+        <h2>Let's build your <em>landmark space.</em></h2>
+        <div class="btn-row"><a class="btn btn--gold" href="contact.html">Start a Project</a><a class="btn btn--ghost" data-contact="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp Us</a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-render="footer"></div>
+
+  <!-- Scripts: config + data (edit) → core (don't edit) -->
+  <script src="assets/js/config/site-config.js"></script>
+  <script src="assets/js/data/services.js"></script>
+  <script src="assets/js/data/projects.js"></script>
+  <script src="assets/js/data/collections.js"></script>
+  <script src="assets/js/data/portfolio.js"></script>
+  <script src="assets/js/core/main.js"></script>
+</body>
+</html>

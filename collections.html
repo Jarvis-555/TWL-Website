@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collections & Catalogue — Timber World Limited</title>
+  <meta name="description" content="Signature doors, sculptural seating, feature tables and brand display units — made to order in Nairobi and tailored in timber, finish, fabric and size.">
+  <meta property="og:title" content="Collections & Catalogue — Timber World Limited">
+  <meta property="og:description" content="Signature doors, sculptural seating, feature tables and brand display units — made to order in Nairobi and tailored in timber, finish, fabric and size.">
+  <meta property="og:image" content="assets/images/brand/og-image.jpg">
+  <meta name="theme-color" content="#141110">
+  <link rel="icon" href="assets/images/brand/favicon.png">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Styles: tokens first (edit), then core -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-render="header"></div>
+
+  <main id="main">
+
+    <!-- ===================== PAGE HERO ===================== -->
+    <section class="page-hero">
+      <img src="assets/images/collections/doors/double-doors.jpg" alt="Solid timber studded double doors">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Collections</div>
+        <span class="eyebrow">Catalogue</span>
+        <h1>Craftsmanship in every <em>grain &amp; joint.</em></h1>
+        <p class="lead">Specify by code, then tailor it — timber species, finish, fabric, size and hardware. Every piece is made to order in our Nairobi workshop.</p>
+      </div>
+    </section>
+
+    <!-- Sticky tabs (built automatically from assets/js/data/collections.js) -->
+    <nav class="collection-tabs" aria-label="Collections"><div class="container" data-render="collection-tabs"></div></nav>
+
+    <!-- All collection sections are generated from assets/js/data/collections.js -->
+    <div data-render="collections"></div>
+
+    <!-- ===================== DOOR STANDARD ===================== -->
+    <section class="section textured-dark on-dark" id="door-standard" style="scroll-margin-top:120px">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <span class="eyebrow">Door Standard</span>
+            <h2>Every door built to <em>one standard.</em></h2>
+            <p class="lead muted">Frames, leaves and hardware follow the same specification, and our door production module works out sizes, hardware and materials automatically.</p>
+            <div class="grid grid-2 mt-l" data-gallery="Door Detailing" data-sector="Door Standard">
+              <div class="media ratio-3x4"><img data-zoom src="assets/images/collections/doors/pyramid-panel-door.jpg" alt="Raised pyramid panels in solid timber" loading="lazy"></div>
+              <div class="media ratio-3x4" style="background:#fff"><img data-zoom src="assets/images/collections/doors/fluted-panel-drawing.jpg" alt="Fluted profile drawn for CNC routing" loading="lazy" style="object-fit:contain"></div>
+            </div>
+          </div>
+          <div class="reveal reveal-delay-2" data-render="door-standard"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MADE TO MEASURE ===================== -->
+    <section class="section on-light">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Tailoring</span><h2 class="mb-0">Made to measure, <em>made for you.</em></h2></div>
+          <p class="muted">Every catalogue piece is a starting point. Tell us the space and we will adapt it.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="value-card reveal"><span class="num">01</span><h3>Timber</h3><p class="muted">Solid hardwoods, veneers and finger-jointed stock from our materials library.</p></div>
+          <div class="value-card reveal reveal-delay-1"><span class="num">02</span><h3>Finish</h3><p class="muted">Stains, lacquers and distressed finishes matched to an approved sample.</p></div>
+          <div class="value-card reveal reveal-delay-2"><span class="num">03</span><h3>Upholstery</h3><p class="muted">Client fabric or ours — fitted by our in-house upholstery team.</p></div>
+          <div class="value-card reveal reveal-delay-3"><span class="num">04</span><h3>Size &amp; Detail</h3><p class="muted">Dimensioned in CAD for comfort and repeat production at volume.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DOWNLOADS ===================== -->
+    <!-- Put PDFs in assets/docs/ and set their names in assets/js/config/site-config.js -->
+    <section class="section on-ink" id="downloads" style="scroll-margin-top:120px">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Downloads</span><h2 class="mb-0">Take the <em>catalogue</em> with you.</h2></div>
+          <p class="muted">For architects, designers and procurement teams.</p>
+        </div>
+        <div class="grid grid-2">
+          <a class="download-card reveal" data-contact="catalogue" href="#" download><div><small>PDF</small><h3>Product Catalogue</h3></div><span class="link-arrow">Download ↓</span></a>
+          <a class="download-card reveal reveal-delay-1" data-contact="profile" href="#" download><div><small>PDF</small><h3>Company Profile</h3></div><span class="link-arrow">Download ↓</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div data-render="footer"></div>
+
+  <!-- Scripts: config + data (edit) → core (don't edit) -->
+  <script src="assets/js/config/site-config.js"></script>
+  <script src="assets/js/data/services.js"></script>
+  <script src="assets/js/data/projects.js"></script>
+  <script src="assets/js/data/collections.js"></script>
+  <script src="assets/js/data/portfolio.js"></script>
+  <script src="assets/js/core/main.js"></script>
+</body>
+</html>
